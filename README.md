@@ -11,7 +11,7 @@ Extension to [Unitful.jl](https://github.com/PainterQubits/Unitful.jl) with supp
 
 In the Julia REPL, type the following to install UnitfulGaussian.jl and Unitful.jl (recommended):
 
-```julia
+```julia-repl
 julia> ] # type `]` to drop into pkg-mode
 pkg> add UnitfulGaussian
 ```
