@@ -17,7 +17,7 @@ pkg> add UnitfulGaussian
 ```
 
 Alternatively, you can also use Pkg.jl's `add()` function:
-```julia-repl
+```julia
 import Pkg
 Pkg.add(["UnitfulGaussian", "Unitful"])
 ```
